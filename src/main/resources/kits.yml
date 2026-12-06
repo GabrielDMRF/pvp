@@ -1,0 +1,190 @@
+# Los slots de los kits usan la numeración del inventario del jugador (0-35).
+kits:
+  sword:
+    enabled: true
+    compatible-modes: [1v1, 2v2, 3v3, ffa, team_ffa]
+    health: 20.0
+    food: 20
+    saturation: 20.0
+    items:
+      - slot: 0
+        material: IRON_SWORD
+        amount: 1
+        enchantments:
+          minecraft:sharpness: 2
+      - slot: 1
+        material: GOLDEN_APPLE
+        amount: 8
+    armor:
+      helmet: IRON_HELMET
+      chestplate: IRON_CHESTPLATE
+      leggings: IRON_LEGGINGS
+      boots: IRON_BOOTS
+  axe:
+    enabled: true
+    compatible-modes: [1v1, 2v2, 3v3]
+    health: 20.0
+    food: 20
+    saturation: 20.0
+    items:
+      - slot: 0
+        material: IRON_AXE
+        amount: 1
+        enchantments:
+          minecraft:sharpness: 2
+      - slot: 1
+        material: SHIELD
+        amount: 1
+    armor:
+      helmet: IRON_HELMET
+      chestplate: IRON_CHESTPLATE
+      leggings: IRON_LEGGINGS
+      boots: IRON_BOOTS
+  uhc:
+    enabled: true
+    compatible-modes: [1v1, 2v2, 3v3, ffa]
+    health: 20.0
+    food: 20
+    saturation: 12.0
+    items:
+      - slot: 0
+        material: IRON_SWORD
+        amount: 1
+        enchantments:
+          minecraft:sharpness: 2
+      - slot: 1
+        material: BOW
+        amount: 1
+      - slot: 2
+        material: ARROW
+        amount: 16
+      - slot: 3
+        material: GOLDEN_APPLE
+        amount: 6
+    armor:
+      helmet: IRON_HELMET
+      chestplate: IRON_CHESTPLATE
+      leggings: IRON_LEGGINGS
+      boots: IRON_BOOTS
+  nodebuff:
+    enabled: true
+    compatible-modes: [1v1, 2v2, 3v3, ffa]
+    health: 20.0
+    food: 20
+    saturation: 20.0
+    items:
+      - slot: 0
+        material: DIAMOND_SWORD
+        amount: 1
+      - slot: 1
+        material: ENDER_PEARL
+        amount: 16
+      - slot: 2
+        material: SPLASH_POTION
+        amount: 32
+        potion: STRONG_HEALING
+    armor:
+      helmet: DIAMOND_HELMET
+      chestplate: DIAMOND_CHESTPLATE
+      leggings: DIAMOND_LEGGINGS
+      boots: DIAMOND_BOOTS
+  pot:
+    enabled: true
+    compatible-modes: [1v1, 2v2, 3v3, ffa]
+    health: 20.0
+    food: 20
+    saturation: 20.0
+    items:
+      - slot: 0
+        material: DIAMOND_SWORD
+        amount: 1
+      - slot: 1
+        material: SPLASH_POTION
+        amount: 32
+        potion: STRONG_HEALING
+      - slot: 2
+        material: ENDER_PEARL
+        amount: 16
+      - slot: 3
+        material: COOKED_BEEF
+        amount: 16
+    armor:
+      helmet: DIAMOND_HELMET
+      chestplate: DIAMOND_CHESTPLATE
+      leggings: DIAMOND_LEGGINGS
+      boots: DIAMOND_BOOTS
+  smp:
+    enabled: true
+    compatible-modes: [1v1, 2v2, ffa]
+    health: 20.0
+    food: 20
+    saturation: 12.0
+    items:
+      - slot: 0
+        material: DIAMOND_SWORD
+        amount: 1
+      - slot: 1
+        material: DIAMOND_AXE
+        amount: 1
+      - slot: 2
+        material: BOW
+        amount: 1
+      - slot: 3
+        material: ARROW
+        amount: 32
+      - slot: 4
+        material: GOLDEN_APPLE
+        amount: 8
+    armor:
+      helmet: DIAMOND_HELMET
+      chestplate: DIAMOND_CHESTPLATE
+      leggings: DIAMOND_LEGGINGS
+      boots: DIAMOND_BOOTS
+  custom:
+    enabled: true
+    compatible-modes: [1v1, 2v2, 3v3, ffa, team_ffa]
+    health: 20.0
+    food: 20
+    saturation: 20.0
+    items:
+      - slot: 0
+        material: DIAMOND_SWORD
+        amount: 1
+      - slot: 1
+        material: GOLDEN_APPLE
+        amount: 4
+    armor:
+      helmet: DIAMOND_HELMET
+      chestplate: DIAMOND_CHESTPLATE
+      leggings: DIAMOND_LEGGINGS
+      boots: DIAMOND_BOOTS
+  crystal:
+    enabled: true
+    compatible-modes: [1v1, 2v2]
+    health: 20.0
+    food: 20
+    saturation: 20.0
+    items:
+      - slot: 0
+        material: NETHERITE_SWORD
+        amount: 1
+      - slot: 1
+        material: OBSIDIAN
+        amount: 64
+      - slot: 2
+        material: END_CRYSTAL
+        amount: 64
+      - slot: 3
+        material: TOTEM_OF_UNDYING
+        amount: 1
+      - slot: 4
+        material: END_CRYSTAL
+        amount: 64
+    offhand:
+      material: TOTEM_OF_UNDYING
+      amount: 1
+    armor:
+      helmet: NETHERITE_HELMET
+      chestplate: NETHERITE_CHESTPLATE
+      leggings: NETHERITE_LEGGINGS
+      boots: NETHERITE_BOOTS

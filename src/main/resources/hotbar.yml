@@ -1,0 +1,28 @@
+# Los objetos tienen una etiqueta persistente y no se pueden soltar, mover ni intercambiar.
+# Los slots van del 0 (izquierda) al 8 (derecha).
+# Usa estos identificadores estables al registrar acciones en los módulos correspondientes.
+items:
+  mode_selector:
+    slot: 0
+    material: COMPASS
+    name: "&bSelector de modos"
+    lore:
+      - "&7Elige una modalidad y kit."
+  profile:
+    slot: 2
+    material: PLAYER_HEAD
+    name: "&ePerfil"
+    lore:
+      - "&7Consulta tus estadísticas."
+  settings:
+    slot: 4
+    material: REDSTONE_TORCH
+    name: "&aAjustes"
+    lore:
+      - "&7Configura tus preferencias."
+  leaderboards:
+    slot: 6
+    material: BOOK
+    name: "&6Clasificación"
+    lore:
+      - "&7Consulta las posiciones."

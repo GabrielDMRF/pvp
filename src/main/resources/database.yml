@@ -1,0 +1,4 @@
+storage:
+  # Ruta relativa a los datos del plugin. Se rechazan rutas que intenten salir de esa carpeta.
+  file: practice.db
+  busy-timeout-ms: 5000

@@ -1,0 +1,7 @@
+storage:
+  maximum-blocks-per-arena: 100000
+  snapshot-blocks-per-tick: 500
+  reset-blocks-per-tick: 500
+  task-period-ticks: 1
+
+arenas: {}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141d">
+  <title>PracticeTournament | Panel</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <main id="login" class="login-shell" hidden>
+    <form id="login-form" class="login-card">
+      <div class="brand-mark">PT</div>
+      <p class="eyebrow">PRACTICE TOURNAMENT</p>
+      <h1>Panel de administración</h1>
+      <p class="muted">Acceso privado al estado y la gestión del servidor.</p>
+      <label for="password">Contraseña de panel</label>
+      <input id="password" name="password" type="password" autocomplete="current-password"
+             minlength="16" required>
+      <button class="button primary full" type="submit">Entrar al panel</button>
+      <p id="login-error" class="form-error" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <div id="dashboard" class="app-shell" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="PracticeTournament">
+        <span class="brand-mark small">PT</span>
+        <span><strong>Practice</strong><small>CONTROL CENTER</small></span>
+      </a>
+      <nav id="navigation" aria-label="Navegación principal">
+        <button class="nav-link active" data-view="overview"><span>◈</span> Resumen</button>
+        <button class="nav-link" data-view="tournaments"><span>♜</span> Torneos</button>
+        <button class="nav-link" data-view="arenas"><span>▦</span> Arenas</button>
+        <button class="nav-link" data-view="configuration"><span>⚙</span> Configuración</button>
+        <button class="nav-link" data-view="leaderboard"><span>↗</span> Clasificación</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="connection-dot" id="connection-dot"></span>
+        <span id="connection-label">Conectando…</span>
+        <button id="logout" class="logout">Cerrar sesión</button>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="page-eyebrow">VISTA GENERAL</p>
+          <h1 id="page-title">Resumen del servidor</h1>
+        </div>
+        <button id="refresh" class="button secondary">Actualizar <span>↻</span></button>
+      </header>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+      <section id="view-overview" class="view">
+        <div class="metric-grid">
+          <article class="metric-card"><span>Jugadores online</span><strong id="metric-online">—</strong><small id="metric-capacity">Servidor cargando</small></article>
+          <article class="metric-card"><span>Arenas disponibles</span><strong id="metric-arenas">—</strong><small>Preparadas para jugar</small></article>
+          <article class="metric-card"><span>Torneos activos</span><strong id="metric-tournaments">—</strong><small>En curso o pausados</small></article>
+          <article class="metric-card"><span>Versión</span><strong id="metric-version">—</strong><small id="metric-server">Paper</small></article>
+        </div>
+        <div class="panel-grid">
+          <section class="panel">
+            <div class="panel-heading"><div><p class="eyebrow">PRESENCIA</p><h2>Jugadores conectados</h2></div></div>
+            <div id="players" class="player-list empty-state">Esperando datos del servidor…</div>
+          </section>
+          <section class="panel">
+            <div class="panel-heading"><div><p class="eyebrow">SISTEMA</p><h2>Estado del servidor</h2></div></div>
+            <dl id="server-details" class="detail-list"></dl>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-tournaments" class="view" hidden>
+        <section class="panel">
+          <div class="panel-heading"><div><p class="eyebrow">COMPETICIÓN</p><h2>Torneos</h2></div></div>
+          <form id="create-tournament" class="inline-form">
+            <label>Nombre<input name="name" maxlength="24" pattern="[a-z0-9][a-z0-9_-]{0,23}" placeholder="sabado-pvp" required></label>
+            <label>Kit<select name="kit" id="tournament-kit" required></select></label>
+            <button class="button primary" type="submit">Crear torneo</button>
+          </form>
+          <div id="tournaments" class="card-list empty-state">Cargando torneos…</div>
+        </section>
+      </section>
+
+      <section id="view-arenas" class="view" hidden>
+        <section class="panel">
+          <div class="panel-heading"><div><p class="eyebrow">INFRAESTRUCTURA</p><h2>Arenas</h2></div></div>
+          <p class="muted">La geometría y los puntos de aparición se configuran dentro del juego. Desde aquí puedes ajustar compatibilidad, disponibilidad y restauración.</p>
+          <div id="arenas" class="card-list empty-state">Cargando arenas…</div>
+        </section>
+      </section>
+
+      <section id="view-configuration" class="view" hidden>
+        <section class="panel">
+          <div class="panel-heading"><div><p class="eyebrow">SERVIDOR</p><h2>Configuración permitida</h2></div></div>
+          <p class="notice">Los cambios se guardan en <code>config.yml</code> y requieren reiniciar el servidor para aplicarse a las sesiones nuevas.</p>
+          <form id="configuration-form" class="settings-grid">
+            <label>Máximo de jugadores FFA<input name="ffa.maximum-players" type="number" min="2" max="64" required></label>
+            <label>Caducidad de retos (segundos)<input name="duel.invitation-expiry-seconds" type="number" min="5" max="3600" required></label>
+            <label>Caducidad de solicitudes de amistad (segundos)<input name="friends.invitation-expiry-seconds" type="number" min="5" max="3600" required></label>
+            <button class="button primary" type="submit">Guardar cambios</button>
+          </form>
+        </section>
+      </section>
+
+      <section id="view-leaderboard" class="view" hidden>
+        <section class="panel">
+          <div class="panel-heading"><div><p class="eyebrow">RENDIMIENTO</p><h2>Clasificación</h2></div></div>
+          <form id="leaderboard-form" class="inline-form">
+            <label>Modalidad<select name="mode">
+              <option value="1v1">1v1</option><option value="2v2">2v2</option><option value="3v3">3v3</option>
+              <option value="ffa">FFA</option><option value="team_ffa">FFA por equipos</option>
+            </select></label>
+            <label>Kit<input name="kit" maxlength="32" placeholder="Todos"></label>
+            <button class="button primary" type="submit">Consultar</button>
+          </form>
+          <div id="leaderboard" class="table-wrap empty-state">Elige una modalidad para consultar.</div>
+        </section>
+      </section>
+      <footer class="footer">PracticeTournament · Panel privado · <span id="updated-at">Sin sincronizar</span></footer>
+    </main>
+  </div>
+</body>
+</html>

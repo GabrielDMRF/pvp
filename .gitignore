@@ -1,0 +1,14 @@
+/target/
+/.idea/
+/.vscode/
+/.github/modernize/
+/dashboard/node_modules/
+/dashboard/.vercel/
+/dashboard/.env
+/dashboard/.env.*
+!/dashboard/.env.example
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.jar

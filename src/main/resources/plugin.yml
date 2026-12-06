@@ -1,0 +1,62 @@
+name: PracticeTournament
+version: '${project.version}'
+main: com.pvp.practice.PracticeTournamentPlugin
+api-version: '1.21.11'
+description: Servidor permanente de práctica PvP y torneos administrados.
+authors: [Farestine]
+
+commands:
+  setspawn:
+    description: Guarda el spawn del servidor en tu ubicación actual.
+    usage: /setspawn
+    permission: practice.admin.setspawn
+  spawn:
+    description: Te teletransporta al spawn configurado del servidor.
+    usage: /spawn
+  party:
+    aliases: [grupo]
+    description: Crea y administra tu grupo de práctica.
+    usage: /grupo <crear|invitar|aceptar|rechazar|expulsar|salir|transferir|disolver|listar|privacidad|unirse|invitaciones>
+  arena:
+    description: Crea, configura y administra arenas de práctica.
+    usage: /arena <crear|esquina1|esquina2|aparicion|limpiarapariciones|instantanea|configurar|habilitar|deshabilitar|restaurar|listar|estado>
+    permission: practice.admin.arena
+  duel:
+    aliases: [duelo]
+    description: Reta a jugadores o grupos a duelos con kit.
+    usage: /duelo <jugador> <kit> | /duelo aceptar | /duelo grupo <líder> <kit> | /duelo grupo <aceptar|rechazar>
+  queue:
+    aliases: [cola]
+    description: Busca un rival para un duelo 1v1.
+    usage: /cola entrar <kit> | /cola salir
+  stats:
+    aliases: [estadisticas]
+    description: Consulta tus estadísticas o las de otro jugador conectado.
+    usage: /estadisticas [jugador]
+  top:
+    aliases: [clasificacion]
+    description: Muestra las mejores estadísticas de los modos de práctica.
+    usage: /clasificacion [1v1|2v2|3v3|ffa|team_ffa] [kit]
+  friends:
+    aliases: [amigos, amigo]
+    description: Envía invitaciones y administra tu lista de amistades.
+    usage: /amigos <invitar|aceptar|rechazar|eliminar|lista> [jugador]
+  ffa:
+    aliases: [todos-contra-todos]
+    description: Entra o sal de una sesión FFA individual o por equipos.
+    usage: /ffa entrar <kit> | /ffa equipo entrar <kit> | /ffa salir
+  tournament:
+    aliases: [torneo]
+    description: Crea, juega y consulta torneos de eliminación directa.
+    usage: /torneo <crear|entrar|salir|iniciar|reanudar|cancelar|estado|cuadro> [nombre] [kit]
+
+permissions:
+  practice.admin.setspawn:
+    description: Permite configurar el spawn del servidor.
+    default: op
+  practice.admin.arena:
+    description: Permite crear y administrar arenas de práctica.
+    default: op
+  practice.admin.tournament:
+    description: Permite crear, iniciar, reanudar y cancelar torneos.
+    default: op
