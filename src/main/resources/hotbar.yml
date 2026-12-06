@@ -5,24 +5,54 @@ items:
   mode_selector:
     slot: 0
     material: COMPASS
-    name: "&bSelector de modos"
+    name: "&bMenú de práctica"
     lore:
-      - "&7Elige una modalidad y kit."
+      - "&7Modos, grupos y torneos."
+  party:
+    slot: 1
+    material: WHITE_BANNER
+    name: "&dGrupo"
+    lore:
+      - "&7Invita y administra tu grupo."
   profile:
     slot: 2
     material: PLAYER_HEAD
     name: "&ePerfil"
     lore:
       - "&7Consulta tus estadísticas."
+  friends:
+    slot: 3
+    material: GOLDEN_APPLE
+    name: "&aAmistades"
+    lore:
+      - "&7Amigos conectados y solicitudes."
   settings:
     slot: 4
     material: REDSTONE_TORCH
     name: "&aAjustes"
     lore:
       - "&7Configura tus preferencias."
+  tournaments:
+    slot: 5
+    material: NETHER_STAR
+    name: "&6Torneos"
+    lore:
+      - "&7Inscríbete y consulta cuadros."
   leaderboards:
     slot: 6
     material: BOOK
     name: "&6Clasificación"
     lore:
       - "&7Consulta las posiciones."
+  leave_session:
+    slot: 7
+    material: BARRIER
+    name: "&cSalir de actividad"
+    lore:
+      - "&7Sal de cola o de una sesión FFA."
+  spawn:
+    slot: 8
+    material: OAK_DOOR
+    name: "&fVolver al spawn"
+    lore:
+      - "&7Regresa a la zona principal."

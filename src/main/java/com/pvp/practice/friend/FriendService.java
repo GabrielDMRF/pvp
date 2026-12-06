@@ -168,6 +168,14 @@ public final class FriendService {
         }));
     }
 
+    public List<String> pendingRequestNames(UUID targetId) {
+        FriendRequest request = requestsByTarget.get(targetId);
+        if (request == null || request.expiresAtMillis() <= System.currentTimeMillis()) {
+            return List.of();
+        }
+        return List.of(request.requesterName());
+    }
+
     public void handleQuit(Player player) {
         FriendRequest request = requestsByTarget.remove(player.getUniqueId());
         if (request != null) {

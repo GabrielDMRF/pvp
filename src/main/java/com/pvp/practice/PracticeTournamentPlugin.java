@@ -254,4 +254,8 @@ public final class PracticeTournamentPlugin extends JavaPlugin {
     public TournamentService getTournamentService() {
         return tournamentService;
     }
+
+    public FriendService getFriendService() {
+        return friendService;
+    }
 }

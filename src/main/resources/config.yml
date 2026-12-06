@@ -62,6 +62,8 @@ messages:
   no-permission: "&cNo tienes permiso para hacer eso."
   players-only: "&cEste comando solo puede ejecutarlo un jugador."
   hotbar-no-space: "&cNo hay espacio libre para guardar los objetos que ocupan la hotbar."
+  hotbar-nothing-to-leave: "&eNo estás en una cola ni en una sesión de la que puedas salir."
+  hotbar-match-cannot-leave: "&eNo puedes abandonar un combate activo desde la hotbar."
   arena-help: "&7Usa /arena <crear|esquina1|esquina2|aparicion|limpiarapariciones|instantanea|configurar|habilitar|deshabilitar|restaurar|listar|estado>."
   arena-invalid-id: "&cID inválido. Usa letras minúsculas, números, guiones y guiones bajos (máx. 32)."
   arena-exists: "&cYa existe esa arena."

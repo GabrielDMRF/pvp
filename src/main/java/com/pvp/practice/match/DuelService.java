@@ -113,6 +113,10 @@ public final class DuelService {
         return matchesByPlayer.containsKey(playerId);
     }
 
+    public boolean isQueued(UUID playerId) {
+        return queueByPlayer.containsKey(playerId);
+    }
+
     public void joinQueue(Player player, String rawKitId) {
         UUID playerId = player.getUniqueId();
         if (isBusy(playerId)) {

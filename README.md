@@ -5,7 +5,7 @@ Plugin Maven para Paper 1.21.11 y Java 21.
 ## Módulos implementados hasta ahora
 
 - Spawn persistente mediante `/setspawn`; `/spawn` vuelve allí y los jugadores aparecen en ese punto al entrar o reaparecer fuera de una sesión.
-- Barra rápida configurable en `plugins/PracticeTournament/hotbar.yml`, con selector de modos, perfil, ajustes y clasificación. Sus objetos se protegen frente a pérdida y movimiento; el selector abre kits de cola 1v1 o FFA, el perfil muestra estadísticas/amistades/clasificación y ajustes guarda la preferencia de invitaciones de grupo en SQLite.
+- Barra rápida configurable en `plugins/PracticeTournament/hotbar.yml`, con accesos directos a modos, grupos, amistades, perfil, torneos, ajustes, clasificación, salida de actividad y spawn. Sus objetos se protegen frente a pérdida y movimiento. El menú central organiza cola 1v1, FFA individual y por equipos, retos 2v2/3v3, gestión de grupos, solicitudes de amistad, retos pendientes y torneos; las listas largas se dividen en páginas.
 - SQLite inicializado en un hilo de trabajo dedicado, con migraciones versionadas, WAL, claves foráneas y tablas base para jugadores, estadísticas, amistades, arenas, partidas y torneos.
 - Servicio de captura y restauración persistente del estado del jugador (inventario, armadura, mano secundaria, experiencia, vida, hambre, efectos, modo de juego, vuelo y ubicación), integrado en los duelos 1v1 iniciales.
 - Gestión de grupos: creación, invitaciones con caducidad, aceptar/rechazar, expulsar, salir, transferir liderazgo, disolver, privacidad pública/privada y bloqueo de invitaciones.
